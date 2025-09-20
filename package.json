@@ -1,0 +1,81 @@
+{
+  "name":"couture-dominosoft",
+  "version": "1.0.0",
+  "description": "Couture Dominosoft",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "electron .",
+    "dev": "electron .",
+    "build:react": "cd frontend && npm run build",
+    "build": "npm run build:react && electron-builder",
+    "postinstall": "electron-builder install-app-deps"
+  },
+  "keywords": [],
+  "author": {
+    "name": "3lmehdi",
+    "email": "163897646+3lmehdi@users.noreply.github.com"
+  },
+  "license": "MIT",
+  "build": {
+    "appId": "com.3lmehdi.couture-dominosoft",
+    "productName": "Couture Dominosoft",
+    "directories": {
+      "buildResources": "assets",
+      "output": "dist"
+    },
+    "files": [
+      "src/**/*",
+      "!**/node_modules/*/{test,__tests__,tests}/**",
+      "!**/node_modules/*/example*/**",
+      "!**/*.map"
+    ],
+    "extraFiles": [
+      "backend.exe"
+    ],
+    "extraResources": [
+      {
+        "from": "backend.exe",
+        "to": "backend.exe"
+      },
+      {
+        "from": "frontend/build",
+        "to": "frontend",
+        "filter": [
+          "**/*"
+        ]
+      },
+      {
+        "from": "mariadb",
+        "to": "mariadb",
+        "filter": [
+          "**/*"
+        ]
+      },
+      {
+        "from": "nodejs",
+        "to": "nodejs"
+      }
+    ],
+    "asarUnpack": [
+      "backend.exe",
+      "frontend/**",
+      "mariadb/**",
+      "nodejs/**"
+    ],
+    "win": {
+      "target": "nsis",
+      "icon": "assets/logo.ico",
+      "requestedExecutionLevel": "requireAdministrator"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "perMachine": true,
+      "include": "src/installer.nsh"
+    }
+  },
+  "devDependencies": {
+    "electron": "^31.2.0",
+    "electron-builder": "^26.0.12"
+  }
+}

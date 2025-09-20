@@ -1,0 +1,524 @@
+2025-06-15 16:19:01 0 [Note] Starting MariaDB 11.8.2-MariaDB source revision 8d36cafe4fc700e6e577d5a36650c58707e76b92 server_uid unknown as process 7064
+2025-06-15 16:19:01 0 [Note] InnoDB: The first data file './ibdata1' did not exist. A new tablespace will be created!
+2025-06-15 16:19:01 0 [Note] InnoDB: Compressed tables use zlib 1.3.1
+2025-06-15 16:19:01 0 [Note] InnoDB: Number of transaction pools: 1
+2025-06-15 16:19:01 0 [Note] InnoDB: Using crc32 + pclmulqdq instructions
+2025-06-15 16:19:01 0 [Note] InnoDB: innodb_buffer_pool_size_max=24m, innodb_buffer_pool_size=21m
+2025-06-15 16:19:01 0 [Note] InnoDB: Completed initialization of buffer pool
+2025-06-15 16:19:01 0 [Note] InnoDB: Setting file './ibdata1' size to 12.000MiB. Physically writing the file full; Please wait ...
+2025-06-15 16:19:01 0 [Note] InnoDB: File './ibdata1' size is now 12.000MiB.
+2025-06-15 16:19:01 0 [Note] InnoDB: File system buffers for log disabled (block size=4096 bytes)
+2025-06-15 16:19:01 0 [Note] InnoDB: Data file .//undo001 did not exist: new to be created
+2025-06-15 16:19:01 0 [Note] InnoDB: Setting file .//undo001 size to 10.000MiB
+2025-06-15 16:19:01 0 [Note] InnoDB: Database physically writes the file full: wait...
+2025-06-15 16:19:01 0 [Note] InnoDB: Data file .//undo002 did not exist: new to be created
+2025-06-15 16:19:01 0 [Note] InnoDB: Setting file .//undo002 size to 10.000MiB
+2025-06-15 16:19:01 0 [Note] InnoDB: Database physically writes the file full: wait...
+2025-06-15 16:19:01 0 [Note] InnoDB: Data file .//undo003 did not exist: new to be created
+2025-06-15 16:19:01 0 [Note] InnoDB: Setting file .//undo003 size to 10.000MiB
+2025-06-15 16:19:01 0 [Note] InnoDB: Database physically writes the file full: wait...
+2025-06-15 16:19:01 0 [Note] InnoDB: Doublewrite buffer not found: creating new
+2025-06-15 16:19:01 0 [Note] InnoDB: Doublewrite buffer created
+2025-06-15 16:19:01 0 [Note] InnoDB: Opened 3 undo tablespaces
+2025-06-15 16:19:01 0 [Note] InnoDB: 128 rollback segments in 3 undo tablespaces are active.
+2025-06-15 16:19:01 0 [Note] InnoDB: Setting file './ibtmp1' size to 12.000MiB. Physically writing the file full; Please wait ...
+2025-06-15 16:19:01 0 [Note] InnoDB: File './ibtmp1' size is now 12.000MiB.
+2025-06-15 16:19:01 0 [Note] InnoDB: log sequence number 0; transaction id 3
+2025-06-15 16:19:01 0 [Note] Plugin 'FEEDBACK' is disabled.
+2025-06-15 16:19:01 0 [Note] mysqld.exe: SSPI: using principal name 'localhost', mech 'Negotiate'
+2025-06-15T15:34:22.162349Z 0 [System] [MY-013169] [Server] C:\Program Files\MySQL\MySQL Server 8.0\bin\mysqld.exe (mysqld 8.0.41) initializing of server in progress as process 7696
+2025-06-15T15:34:22.164555Z 0 [ERROR] [MY-010342] [Server] Can't read from messagefile 'C:\Users\Mehdi\Downloads\salle-des-jeux\salle-des-jeux\mariadb\share\english\errmsg.sys'
+2025-06-15T15:34:22.196093Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import'.
+2025-06-15T15:34:22.196196Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import/source'.
+2025-06-15T15:34:22.196405Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import'.
+2025-06-15T15:34:22.196426Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import/source'.
+2025-06-15T15:34:22.196570Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import'.
+2025-06-15T15:34:22.196589Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import/source'.
+2025-06-15T15:34:22.196838Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import'.
+2025-06-15T15:34:22.196854Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import/source'.
+2025-06-15T15:34:22.196936Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import'.
+2025-06-15T15:34:22.196958Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import/source'.
+2025-06-15T15:34:22.197043Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import'.
+2025-06-15T15:34:22.197059Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import/source'.
+2025-06-15T15:34:22.197158Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import'.
+2025-06-15T15:34:22.197315Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import/source'.
+2025-06-15T15:34:22.197826Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import'.
+2025-06-15T15:34:22.197878Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import/source'.
+2025-06-15T15:34:22.197984Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import'.
+2025-06-15T15:34:22.198003Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import/source'.
+2025-06-15T15:34:22.198201Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import'.
+2025-06-15T15:34:22.198218Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import/source'.
+2025-06-15T15:34:22.198299Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import'.
+2025-06-15T15:34:22.198315Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import/source'.
+2025-06-15T15:34:22.198446Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import'.
+2025-06-15T15:34:22.198463Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import/source'.
+2025-06-15T15:34:22.198670Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import'.
+2025-06-15T15:34:22.198692Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import/source'.
+2025-06-15T15:34:22.198842Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import'.
+2025-06-15T15:34:22.198859Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import/source'.
+2025-06-15T15:34:22.198950Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import'.
+2025-06-15T15:34:22.198968Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import/source'.
+2025-06-15T15:34:22.199056Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import'.
+2025-06-15T15:34:22.199071Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import/source'.
+2025-06-15T15:34:22.199257Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import'.
+2025-06-15T15:34:22.199275Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import/source'.
+2025-06-15T15:34:22.199389Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import'.
+2025-06-15T15:34:22.199427Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import/source'.
+2025-06-15T15:34:22.199531Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import'.
+2025-06-15T15:34:22.199548Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import/source'.
+2025-06-15T15:34:22.199659Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import'.
+2025-06-15T15:34:22.199675Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import/source'.
+2025-06-15T15:34:22.199776Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import'.
+2025-06-15T15:34:22.199793Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import/source'.
+2025-06-15T15:34:22.199903Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import'.
+2025-06-15T15:34:22.199924Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import/source'.
+2025-06-15T15:34:22.200025Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import'.
+2025-06-15T15:34:22.200042Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import/source'.
+2025-06-15T15:34:22.210616Z 0 [ERROR] [MY-010457] [Server] --initialize specified but the data directory has files in it. Aborting.
+2025-06-15T15:34:22.212286Z 0 [ERROR] [MY-013236] [Server] The designated data directory C:\Users\Mehdi\Downloads\salle-des-jeux\salle-des-jeux\mariadb\bin\..\data\ is unusable. You can remove all files that the server added to it.
+2025-06-15T15:34:22.315731Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-06-15T15:34:22.323955Z 0 [System] [MY-010910] [Server] C:\Program Files\MySQL\MySQL Server 8.0\bin\mysqld.exe: Shutdown complete (mysqld 8.0.41)  MySQL Community Server - GPL.
+2025-06-15T15:36:02.139506Z 0 [System] [MY-013169] [Server] C:\Program Files\MySQL\MySQL Server 8.0\bin\mysqld.exe (mysqld 8.0.41) initializing of server in progress as process 7716
+2025-06-15T15:36:02.139984Z 0 [ERROR] [MY-010342] [Server] Can't read from messagefile 'C:\Users\Mehdi\Downloads\salle-des-jeux\salle-des-jeux\mariadb\share\english\errmsg.sys'
+2025-06-15T15:36:02.142930Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import'.
+2025-06-15T15:36:02.142961Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import/source'.
+2025-06-15T15:36:02.143110Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import'.
+2025-06-15T15:36:02.143131Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import/source'.
+2025-06-15T15:36:02.143265Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import'.
+2025-06-15T15:36:02.143284Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import/source'.
+2025-06-15T15:36:02.143528Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import'.
+2025-06-15T15:36:02.143544Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import/source'.
+2025-06-15T15:36:02.143626Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import'.
+2025-06-15T15:36:02.143649Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import/source'.
+2025-06-15T15:36:02.143734Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import'.
+2025-06-15T15:36:02.143750Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import/source'.
+2025-06-15T15:36:02.143905Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import'.
+2025-06-15T15:36:02.143926Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import/source'.
+2025-06-15T15:36:02.144332Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import'.
+2025-06-15T15:36:02.144401Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import/source'.
+2025-06-15T15:36:02.144529Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import'.
+2025-06-15T15:36:02.144549Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import/source'.
+2025-06-15T15:36:02.144745Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import'.
+2025-06-15T15:36:02.144763Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import/source'.
+2025-06-15T15:36:02.144843Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import'.
+2025-06-15T15:36:02.144860Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import/source'.
+2025-06-15T15:36:02.144991Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import'.
+2025-06-15T15:36:02.145008Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import/source'.
+2025-06-15T15:36:02.145163Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import'.
+2025-06-15T15:36:02.145181Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import/source'.
+2025-06-15T15:36:02.145329Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import'.
+2025-06-15T15:36:02.145346Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import/source'.
+2025-06-15T15:36:02.145435Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import'.
+2025-06-15T15:36:02.145452Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import/source'.
+2025-06-15T15:36:02.145537Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import'.
+2025-06-15T15:36:02.145553Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import/source'.
+2025-06-15T15:36:02.145703Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import'.
+2025-06-15T15:36:02.145721Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import/source'.
+2025-06-15T15:36:02.145822Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import'.
+2025-06-15T15:36:02.145846Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import/source'.
+2025-06-15T15:36:02.145944Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import'.
+2025-06-15T15:36:02.145960Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import/source'.
+2025-06-15T15:36:02.146068Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import'.
+2025-06-15T15:36:02.146085Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import/source'.
+2025-06-15T15:36:02.146183Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import'.
+2025-06-15T15:36:02.146201Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import/source'.
+2025-06-15T15:36:02.146343Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import'.
+2025-06-15T15:36:02.146367Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import/source'.
+2025-06-15T15:36:02.146466Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import'.
+2025-06-15T15:36:02.146485Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import/source'.
+2025-06-15T15:36:02.150859Z 0 [ERROR] [MY-010457] [Server] --initialize specified but the data directory has files in it. Aborting.
+2025-06-15T15:36:02.152375Z 0 [ERROR] [MY-013236] [Server] The designated data directory C:\Users\Mehdi\Downloads\salle-des-jeux\salle-des-jeux\mariadb\bin\..\data\ is unusable. You can remove all files that the server added to it.
+2025-06-15T15:36:02.254180Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-06-15T15:36:02.254560Z 0 [System] [MY-010910] [Server] C:\Program Files\MySQL\MySQL Server 8.0\bin\mysqld.exe: Shutdown complete (mysqld 8.0.41)  MySQL Community Server - GPL.
+2025-06-21  1:44:14 0 [Note] Starting MariaDB 11.8.2-MariaDB source revision 8d36cafe4fc700e6e577d5a36650c58707e76b92 server_uid unknown as process 10184
+2025-06-21  1:44:14 0 [ERROR] InnoDB: The data file './ibdata1' must be writable
+2025-06-21  1:44:14 0 [ERROR] InnoDB: The data file './ibdata1' must be writable
+2025-06-21  1:44:14 0 [ERROR] Plugin 'InnoDB' registration as a STORAGE ENGINE failed.
+2025-06-21  1:44:14 0 [Note] Plugin 'FEEDBACK' is disabled.
+2025-06-21  1:44:14 0 [Note] mysqld: SSPI: using principal name 'localhost', mech 'Negotiate'
+2025-06-21  1:44:14 0 [ERROR] Unknown/unsupported storage engine: InnoDB
+2025-06-21  1:44:14 0 [ERROR] Aborting
+2025-06-23 21:33:41 0 [Note] Starting MariaDB 11.8.2-MariaDB source revision 8d36cafe4fc700e6e577d5a36650c58707e76b92 server_uid unknown as process 7840
+2025-06-23 21:33:41 0 [Note] InnoDB: Compressed tables use zlib 1.3.1
+2025-06-23 21:33:41 0 [Note] InnoDB: Number of transaction pools: 1
+2025-06-23 21:33:41 0 [Note] InnoDB: Using crc32 + pclmulqdq instructions
+2025-06-23 21:33:41 0 [Note] InnoDB: innodb_buffer_pool_size_max=128m, innodb_buffer_pool_size=128m
+2025-06-23 21:33:41 0 [Note] InnoDB: Completed initialization of buffer pool
+2025-06-23 21:33:41 0 [Note] InnoDB: File system buffers for log disabled (block size=4096 bytes)
+2025-06-23 21:33:41 0 [Note] InnoDB: Starting crash recovery from checkpoint LSN=428307
+2025-06-23 21:33:41 0 [Note] InnoDB: End of log at LSN=446789
+2025-06-23 21:33:41 0 [Note] InnoDB: To recover: 35 pages
+2025-06-23 21:33:41 0 [Note] InnoDB: Opened 3 undo tablespaces
+2025-06-23 21:33:41 0 [Note] InnoDB: 128 rollback segments in 3 undo tablespaces are active.
+2025-06-23 21:33:41 0 [Note] InnoDB: Removed temporary tablespace data file: "./ibtmp1"
+2025-06-23 21:33:41 0 [Note] InnoDB: Setting file './ibtmp1' size to 12.000MiB. Physically writing the file full; Please wait ...
+2025-06-23 21:33:41 0 [Note] InnoDB: File './ibtmp1' size is now 12.000MiB.
+2025-06-23 21:33:41 0 [Note] InnoDB: log sequence number 446789; transaction id 788
+2025-06-23 21:33:41 0 [Note] Plugin 'FEEDBACK' is disabled.
+2025-06-23 21:33:41 0 [Note] InnoDB: Loading buffer pool(s) from C:\Users\Mehdi\Downloads\salle-des-jeux\salle-des-jeux\mariadb\data\ib_buffer_pool
+2025-06-23 21:33:41 0 [Note] mysqld.exe: SSPI: using principal name 'localhost', mech 'Negotiate'
+2025-06-23 21:33:41 0 [Note] Recovering after a crash using tc.log
+2025-06-23 21:33:41 0 [Note] Starting table crash recovery...
+2025-06-23 21:33:41 0 [Note] Crash table recovery finished.
+2025-06-23 21:33:41 0 [Note] InnoDB: Buffer pool(s) load completed at 250623 21:33:41
+2025-06-23 21:33:43 0 [Note] Server socket created on IP: '::'.
+2025-06-23 21:33:43 0 [Note] Server socket created on IP: '0.0.0.0'.
+2025-06-23 21:33:43 0 [Note] mysqld.exe: Event Scheduler: Loaded 0 events
+2025-06-23 21:33:43 0 [Note] C:\Users\Mehdi\Desktop\logiciel\pos2\mariadb\bin\mysqld.exe: ready for connections.
+Version: '11.8.2-MariaDB'  socket: ''  port: 3307  mariadb.org binary distribution
+2025-06-23 21:35:06 0 [Note] console_event_handler: received CTRL_C_EVENT event, shutting down
+2025-06-23 21:35:06 0 [Note] C:\Users\Mehdi\Desktop\logiciel\pos2\mariadb\bin\mysqld.exe (initiated by: unknown): Normal shutdown
+2025-06-23 21:35:06 0 [Note] InnoDB: FTS optimize thread exiting.
+2025-06-23 21:35:06 0 [Note] InnoDB: Starting shutdown...
+2025-06-23 21:35:06 0 [Note] InnoDB: Dumping buffer pool(s) to C:\Users\Mehdi\Downloads\salle-des-jeux\salle-des-jeux\mariadb\data\ib_buffer_pool
+2025-06-23 21:35:06 0 [Note] InnoDB: Buffer pool(s) dump completed at 250623 21:35:06
+2025-06-23 21:35:06 0 [Note] InnoDB: Removed temporary tablespace data file: "./ibtmp1"
+2025-06-23 21:35:06 0 [Note] InnoDB: Shutdown completed; log sequence number 447113; transaction id 789
+2025-06-23 21:35:06 0 [Note] C:\Users\Mehdi\Desktop\logiciel\pos2\mariadb\bin\mysqld.exe: Shutdown complete
+2025-06-23 21:35:20 0 [Note] Starting MariaDB 11.8.2-MariaDB source revision 8d36cafe4fc700e6e577d5a36650c58707e76b92 server_uid unknown as process 11544
+2025-06-23 21:35:20 0 [Note] InnoDB: Compressed tables use zlib 1.3.1
+2025-06-23 21:35:20 0 [Note] InnoDB: Number of transaction pools: 1
+2025-06-23 21:35:20 0 [Note] InnoDB: Using crc32 + pclmulqdq instructions
+2025-06-23 21:35:20 0 [Note] InnoDB: innodb_buffer_pool_size_max=128m, innodb_buffer_pool_size=128m
+2025-06-23 21:35:20 0 [Note] InnoDB: Completed initialization of buffer pool
+2025-06-23 21:35:20 0 [Note] InnoDB: File system buffers for log disabled (block size=4096 bytes)
+2025-06-23 21:35:20 0 [Note] InnoDB: End of log at LSN=447113
+2025-06-23 21:35:20 0 [Note] InnoDB: Opened 3 undo tablespaces
+2025-06-23 21:35:20 0 [Note] InnoDB: 128 rollback segments in 3 undo tablespaces are active.
+2025-06-23 21:35:20 0 [Note] InnoDB: Setting file './ibtmp1' size to 12.000MiB. Physically writing the file full; Please wait ...
+2025-06-23 21:35:20 0 [Note] InnoDB: File './ibtmp1' size is now 12.000MiB.
+2025-06-23 21:35:20 0 [Note] InnoDB: log sequence number 447113; transaction id 788
+2025-06-23 21:35:20 0 [Note] Plugin 'FEEDBACK' is disabled.
+2025-06-23 21:35:20 0 [Note] InnoDB: Loading buffer pool(s) from C:\Users\Mehdi\Downloads\salle-des-jeux\salle-des-jeux\mariadb\data\ib_buffer_pool
+2025-06-23 21:35:20 0 [Note] mysqld.exe: SSPI: using principal name 'localhost', mech 'Negotiate'
+2025-06-23 21:35:20 0 [Note] InnoDB: Buffer pool(s) load completed at 250623 21:35:20
+2025-06-23 21:35:22 0 [Note] Server socket created on IP: '::'.
+2025-06-23 21:35:22 0 [Note] Server socket created on IP: '0.0.0.0'.
+2025-06-23 21:35:22 0 [Note] mysqld.exe: Event Scheduler: Loaded 0 events
+2025-06-23 21:35:22 0 [Note] C:\Users\Mehdi\Desktop\logiciel\pos2\mariadb\bin\mysqld.exe: ready for connections.
+Version: '11.8.2-MariaDB'  socket: ''  port: 3307  mariadb.org binary distribution
+2025-06-23 21:35:50 0 [Note] Starting MariaDB 11.8.2-MariaDB source revision 8d36cafe4fc700e6e577d5a36650c58707e76b92 server_uid unknown as process 14152
+2025-06-23 21:35:50 0 [ERROR] InnoDB: The data file './ibdata1' must be writable
+2025-06-23 21:35:50 0 [ERROR] InnoDB: The data file './ibdata1' must be writable
+2025-06-23 21:35:50 0 [ERROR] Plugin 'InnoDB' registration as a STORAGE ENGINE failed.
+2025-06-23 21:35:50 0 [Note] Plugin 'FEEDBACK' is disabled.
+2025-06-23 21:35:50 0 [Note] mysqld.exe: SSPI: using principal name 'localhost', mech 'Negotiate'
+2025-06-23 21:35:50 0 [ERROR] Unknown/unsupported storage engine: InnoDB
+2025-06-23 21:35:50 0 [ERROR] Aborting
+2025-06-23 21:35:53 0 [Note] console_event_handler: received CTRL_CLOSE_EVENT event, terminating
+2025-06-23 21:35:58 0 [Note] Starting MariaDB 11.8.2-MariaDB source revision 8d36cafe4fc700e6e577d5a36650c58707e76b92 server_uid unknown as process 8072
+2025-06-23 21:35:58 0 [Note] InnoDB: Compressed tables use zlib 1.3.1
+2025-06-23 21:35:58 0 [Note] InnoDB: Number of transaction pools: 1
+2025-06-23 21:35:58 0 [Note] InnoDB: Using crc32 + pclmulqdq instructions
+2025-06-23 21:35:58 0 [Note] InnoDB: innodb_buffer_pool_size_max=128m, innodb_buffer_pool_size=128m
+2025-06-23 21:35:58 0 [Note] InnoDB: Completed initialization of buffer pool
+2025-06-23 21:35:58 0 [Note] InnoDB: File system buffers for log disabled (block size=4096 bytes)
+2025-06-23 21:35:58 0 [Note] InnoDB: End of log at LSN=447113
+2025-06-23 21:35:59 0 [Note] InnoDB: Opened 3 undo tablespaces
+2025-06-23 21:35:59 0 [Note] InnoDB: 128 rollback segments in 3 undo tablespaces are active.
+2025-06-23 21:35:59 0 [Note] InnoDB: Removed temporary tablespace data file: "./ibtmp1"
+2025-06-23 21:35:59 0 [Note] InnoDB: Setting file './ibtmp1' size to 12.000MiB. Physically writing the file full; Please wait ...
+2025-06-23 21:35:59 0 [Note] InnoDB: File './ibtmp1' size is now 12.000MiB.
+2025-06-23 21:35:59 0 [Note] InnoDB: log sequence number 447113; transaction id 788
+2025-06-23 21:35:59 0 [Note] Plugin 'FEEDBACK' is disabled.
+2025-06-23 21:35:59 0 [Note] InnoDB: Loading buffer pool(s) from C:\Users\Mehdi\Downloads\salle-des-jeux\salle-des-jeux\mariadb\data\ib_buffer_pool
+2025-06-23 21:35:59 0 [Note] mysqld.exe: SSPI: using principal name 'localhost', mech 'Negotiate'
+2025-06-23 21:35:59 0 [Note] Recovering after a crash using tc.log
+2025-06-23 21:35:59 0 [Note] Starting table crash recovery...
+2025-06-23 21:35:59 0 [Note] Crash table recovery finished.
+2025-06-23 21:35:59 0 [Note] InnoDB: Buffer pool(s) load completed at 250623 21:35:59
+2025-06-23 21:36:00 0 [Note] Server socket created on IP: '::'.
+2025-06-23 21:36:00 0 [Note] Server socket created on IP: '0.0.0.0'.
+2025-06-23 21:36:00 0 [Note] mysqld.exe: Event Scheduler: Loaded 0 events
+2025-06-23 21:36:00 0 [Note] C:\Users\Mehdi\Desktop\logiciel\pos2\mariadb\bin\mysqld.exe: ready for connections.
+Version: '11.8.2-MariaDB'  socket: ''  port: 3307  mariadb.org binary distribution
+2025-06-23 21:36:01 0 [Note] console_event_handler: received CTRL_CLOSE_EVENT event, terminating
+2025-07-03T01:13:16.850211Z 0 [Warning] [MY-010915] [Server] 'NO_ZERO_DATE', 'NO_ZERO_IN_DATE' and 'ERROR_FOR_DIVISION_BY_ZERO' sql modes should be used with strict mode. They will be merged with strict mode in a future release.
+2025-07-03T01:13:16.850704Z 0 [System] [MY-010116] [Server] C:\Program Files\MySQL\MySQL Server 8.0\bin\mysqld.exe (mysqld 8.0.41) starting as process 15020
+2025-07-03T01:13:16.860104Z 0 [ERROR] [MY-010342] [Server] Can't read from messagefile 'C:\Users\Mehdi\Downloads\salle-des-jeux\salle-des-jeux\mariadb\share\english\errmsg.sys'
+2025-07-03T01:13:16.863121Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import'.
+2025-07-03T01:13:16.863160Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import/source'.
+2025-07-03T01:13:16.863228Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import'.
+2025-07-03T01:13:16.863258Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import/source'.
+2025-07-03T01:13:16.863309Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import'.
+2025-07-03T01:13:16.863319Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import/source'.
+2025-07-03T01:13:16.863422Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import'.
+2025-07-03T01:13:16.863430Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import/source'.
+2025-07-03T01:13:16.863472Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import'.
+2025-07-03T01:13:16.863482Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import/source'.
+2025-07-03T01:13:16.863520Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import'.
+2025-07-03T01:13:16.863533Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import/source'.
+2025-07-03T01:13:16.863574Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import'.
+2025-07-03T01:13:16.863590Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import/source'.
+2025-07-03T01:13:16.863695Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import'.
+2025-07-03T01:13:16.863703Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import/source'.
+2025-07-03T01:13:16.863747Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import'.
+2025-07-03T01:13:16.863759Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import/source'.
+2025-07-03T01:13:16.863843Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import'.
+2025-07-03T01:13:16.863851Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import/source'.
+2025-07-03T01:13:16.863888Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import'.
+2025-07-03T01:13:16.863900Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import/source'.
+2025-07-03T01:13:16.863955Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import'.
+2025-07-03T01:13:16.863971Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import/source'.
+2025-07-03T01:13:16.864029Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import'.
+2025-07-03T01:13:16.864041Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import/source'.
+2025-07-03T01:13:16.864100Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import'.
+2025-07-03T01:13:16.864108Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import/source'.
+2025-07-03T01:13:16.864149Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import'.
+2025-07-03T01:13:16.864159Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import/source'.
+2025-07-03T01:13:16.864197Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import'.
+2025-07-03T01:13:16.864206Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import/source'.
+2025-07-03T01:13:16.864271Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import'.
+2025-07-03T01:13:16.864292Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import/source'.
+2025-07-03T01:13:16.864333Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import'.
+2025-07-03T01:13:16.864341Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import/source'.
+2025-07-03T01:13:16.864386Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import'.
+2025-07-03T01:13:16.864396Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import/source'.
+2025-07-03T01:13:16.864443Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import'.
+2025-07-03T01:13:16.864450Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import/source'.
+2025-07-03T01:13:16.864496Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import'.
+2025-07-03T01:13:16.864511Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import/source'.
+2025-07-03T01:13:16.864556Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import'.
+2025-07-03T01:13:16.864572Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import/source'.
+2025-07-03T01:13:16.864611Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import'.
+2025-07-03T01:13:16.864620Z 0 [Warning] [MY-000090] [Server] Unknown LDML tag: 'charsets/charset/collation/rules/import/source'.
+2025-07-03T01:13:16.996265Z 1 [System] [MY-011012] [Server] Starting upgrade of data directory.
+2025-07-03T01:13:16.997461Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2025-07-03T01:13:17.104157Z 1 [ERROR] [MY-012224] [InnoDB] Tablespace flags are invalid in datafile: .\ibdata1, Space ID:0, Flags: 21. Please refer to http://dev.mysql.com/doc/refman/8.0/en/innodb-troubleshooting-datadict.html for how to resolve the issue.
+2025-07-03T01:13:17.107476Z 1 [ERROR] [MY-012237] [InnoDB] Corrupted page [page id: space=0, page number=0] of datafile '.\ibdata1' could not be found in the doublewrite buffer.
+2025-07-03T01:13:17.109625Z 1 [ERROR] [MY-012930] [InnoDB] Plugin initialization aborted with error Data structure corruption.
+2025-07-03T01:13:17.154934Z 1 [ERROR] [MY-011013] [Server] Failed to initialize DD Storage Engine.
+2025-07-03T01:13:17.159566Z 0 [ERROR] [MY-010020] [Server] Data Dictionary initialization failed.
+2025-07-03T01:13:17.160285Z 0 [ERROR] [MY-010119] [Server] Aborting
+2025-07-03T01:13:17.162969Z 0 [System] [MY-010910] [Server] C:\Program Files\MySQL\MySQL Server 8.0\bin\mysqld.exe: Shutdown complete (mysqld 8.0.41)  MySQL Community Server - GPL.
+2025-07-03  3:13:22 0 [Note] Starting MariaDB 11.8.2-MariaDB source revision 8d36cafe4fc700e6e577d5a36650c58707e76b92 server_uid unknown as process 2068
+2025-07-03  3:13:22 0 [Note] InnoDB: Compressed tables use zlib 1.3.1
+2025-07-03  3:13:22 0 [Note] InnoDB: Number of transaction pools: 1
+2025-07-03  3:13:22 0 [Note] InnoDB: Using crc32 + pclmulqdq instructions
+2025-07-03  3:13:22 0 [Note] InnoDB: innodb_buffer_pool_size_max=128m, innodb_buffer_pool_size=128m
+2025-07-03  3:13:22 0 [Note] InnoDB: Completed initialization of buffer pool
+2025-07-03  3:13:22 0 [Note] InnoDB: File system buffers for log disabled (block size=4096 bytes)
+2025-07-03  3:13:22 0 [Note] InnoDB: End of log at LSN=447113
+2025-07-03  3:13:22 0 [Note] InnoDB: Opened 3 undo tablespaces
+2025-07-03  3:13:22 0 [Note] InnoDB: 128 rollback segments in 3 undo tablespaces are active.
+2025-07-03  3:13:22 0 [Note] InnoDB: Setting file './ibtmp1' size to 12.000MiB. Physically writing the file full; Please wait ...
+2025-07-03  3:13:22 0 [Note] InnoDB: File './ibtmp1' size is now 12.000MiB.
+2025-07-03  3:13:22 0 [Note] InnoDB: log sequence number 447113; transaction id 788
+2025-07-03  3:13:22 0 [Note] InnoDB: Loading buffer pool(s) from C:\Users\Mehdi\Downloads\salle-des-jeux\salle-des-jeux\mariadb\data\ib_buffer_pool
+2025-07-03  3:13:22 0 [Note] Plugin 'FEEDBACK' is disabled.
+2025-07-03  3:13:22 0 [Note] mysqld.exe: SSPI: using principal name 'localhost', mech 'Negotiate'
+2025-07-03  3:13:22 0 [Note] InnoDB: Buffer pool(s) load completed at 250703  3:13:22
+2025-07-03  3:13:24 0 [Note] Server socket created on IP: '::'.
+2025-07-03  3:13:24 0 [Note] Server socket created on IP: '0.0.0.0'.
+2025-07-03  3:13:24 0 [Note] mysqld.exe: Event Scheduler: Loaded 0 events
+2025-07-03  3:13:24 0 [Note] C:\Users\Mehdi\Downloads\salle-des-jeux\salle-des-jeux\mariadb\bin\mysqld.exe: ready for connections.
+Version: '11.8.2-MariaDB'  socket: ''  port: 3307  mariadb.org binary distribution
+2025-07-03  3:13:45 0 [Note] console_event_handler: received CTRL_C_EVENT event, shutting down
+2025-07-03  3:13:45 0 [Note] C:\Users\Mehdi\Downloads\salle-des-jeux\salle-des-jeux\mariadb\bin\mysqld.exe (initiated by: unknown): Normal shutdown
+2025-07-03  3:13:45 0 [Note] InnoDB: FTS optimize thread exiting.
+2025-07-03  3:13:45 0 [Note] InnoDB: Starting shutdown...
+2025-07-03  3:13:45 0 [Note] InnoDB: Dumping buffer pool(s) to C:\Users\Mehdi\Downloads\salle-des-jeux\salle-des-jeux\mariadb\data\ib_buffer_pool
+2025-07-03  3:13:45 0 [Note] InnoDB: Buffer pool(s) dump completed at 250703  3:13:45
+2025-07-03  3:13:45 0 [Note] InnoDB: Removed temporary tablespace data file: "./ibtmp1"
+2025-07-03  3:13:45 0 [Note] InnoDB: Shutdown completed; log sequence number 447113; transaction id 789
+2025-07-03  3:13:45 0 [Note] C:\Users\Mehdi\Downloads\salle-des-jeux\salle-des-jeux\mariadb\bin\mysqld.exe: Shutdown complete
+2025-07-03  3:13:46 0 [Note] Starting MariaDB 11.8.2-MariaDB source revision 8d36cafe4fc700e6e577d5a36650c58707e76b92 server_uid unknown as process 5652
+2025-07-03  3:13:46 0 [Note] InnoDB: Compressed tables use zlib 1.3.1
+2025-07-03  3:13:46 0 [Note] InnoDB: Number of transaction pools: 1
+2025-07-03  3:13:46 0 [Note] InnoDB: Using crc32 + pclmulqdq instructions
+2025-07-03  3:13:46 0 [Note] InnoDB: innodb_buffer_pool_size_max=128m, innodb_buffer_pool_size=128m
+2025-07-03  3:13:46 0 [Note] InnoDB: Completed initialization of buffer pool
+2025-07-03  3:13:46 0 [Note] InnoDB: File system buffers for log disabled (block size=4096 bytes)
+2025-07-03  3:13:46 0 [Note] InnoDB: End of log at LSN=447113
+2025-07-03  3:13:46 0 [Note] InnoDB: Opened 3 undo tablespaces
+2025-07-03  3:13:46 0 [Note] InnoDB: 128 rollback segments in 3 undo tablespaces are active.
+2025-07-03  3:13:46 0 [Note] InnoDB: Setting file './ibtmp1' size to 12.000MiB. Physically writing the file full; Please wait ...
+2025-07-03  3:13:46 0 [Note] InnoDB: File './ibtmp1' size is now 12.000MiB.
+2025-07-03  3:13:46 0 [Note] InnoDB: log sequence number 447113; transaction id 788
+2025-07-03  3:13:46 0 [Note] Plugin 'FEEDBACK' is disabled.
+2025-07-03  3:13:46 0 [Note] InnoDB: Loading buffer pool(s) from C:\Users\Mehdi\Downloads\salle-des-jeux\salle-des-jeux\mariadb\data\ib_buffer_pool
+2025-07-03  3:13:46 0 [Note] mysqld.exe: SSPI: using principal name 'localhost', mech 'Negotiate'
+2025-07-03  3:13:46 0 [Note] InnoDB: Buffer pool(s) load completed at 250703  3:13:46
+2025-07-03  3:13:47 0 [Note] Server socket created on IP: '::'.
+2025-07-03  3:13:47 0 [Note] Server socket created on IP: '0.0.0.0'.
+2025-07-03  3:13:47 0 [Note] mysqld.exe: Event Scheduler: Loaded 0 events
+2025-07-03  3:13:47 0 [Note] C:\Users\Mehdi\Downloads\salle-des-jeux\salle-des-jeux\mariadb\bin\mysqld.exe: ready for connections.
+Version: '11.8.2-MariaDB'  socket: ''  port: 3307  mariadb.org binary distribution
+2025-07-03  3:14:33 0 [Note] console_event_handler: received CTRL_C_EVENT event, shutting down
+2025-07-03  3:14:33 0 [Note] C:\Users\Mehdi\Downloads\salle-des-jeux\salle-des-jeux\mariadb\bin\mysqld.exe (initiated by: unknown): Normal shutdown
+2025-07-03  3:14:33 0 [Note] InnoDB: FTS optimize thread exiting.
+2025-07-03  3:14:33 0 [Note] InnoDB: Starting shutdown...
+2025-07-03  3:14:33 0 [Note] InnoDB: Dumping buffer pool(s) to C:\Users\Mehdi\Downloads\salle-des-jeux\salle-des-jeux\mariadb\data\ib_buffer_pool
+2025-07-03  3:14:33 0 [Note] InnoDB: Buffer pool(s) dump completed at 250703  3:14:33
+2025-07-03  3:14:34 0 [Note] InnoDB: Removed temporary tablespace data file: "./ibtmp1"
+2025-07-03  3:14:34 0 [Note] InnoDB: Shutdown completed; log sequence number 447113; transaction id 789
+2025-07-03  3:14:34 0 [Note] C:\Users\Mehdi\Downloads\salle-des-jeux\salle-des-jeux\mariadb\bin\mysqld.exe: Shutdown complete
+2025-07-03  3:17:00 0 [Note] Starting MariaDB 11.8.2-MariaDB source revision 8d36cafe4fc700e6e577d5a36650c58707e76b92 server_uid unknown as process 15732
+2025-07-03  3:17:00 0 [Note] InnoDB: Compressed tables use zlib 1.3.1
+2025-07-03  3:17:00 0 [Note] InnoDB: Number of transaction pools: 1
+2025-07-03  3:17:00 0 [Note] InnoDB: Using crc32 + pclmulqdq instructions
+2025-07-03  3:17:00 0 [Note] InnoDB: innodb_buffer_pool_size_max=128m, innodb_buffer_pool_size=128m
+2025-07-03  3:17:00 0 [Note] InnoDB: Completed initialization of buffer pool
+2025-07-03  3:17:00 0 [Note] InnoDB: File system buffers for log disabled (block size=4096 bytes)
+2025-07-03  3:17:00 0 [Note] InnoDB: End of log at LSN=447113
+2025-07-03  3:17:00 0 [Note] InnoDB: Opened 3 undo tablespaces
+2025-07-03  3:17:00 0 [Note] InnoDB: 128 rollback segments in 3 undo tablespaces are active.
+2025-07-03  3:17:00 0 [Note] InnoDB: Setting file './ibtmp1' size to 12.000MiB. Physically writing the file full; Please wait ...
+2025-07-03  3:17:00 0 [Note] InnoDB: File './ibtmp1' size is now 12.000MiB.
+2025-07-03  3:17:00 0 [Note] InnoDB: log sequence number 447113; transaction id 788
+2025-07-03  3:17:00 0 [Note] Plugin 'FEEDBACK' is disabled.
+2025-07-03  3:17:00 0 [Note] InnoDB: Loading buffer pool(s) from C:\Users\Mehdi\Downloads\salle-des-jeux\salle-des-jeux\mariadb\data\ib_buffer_pool
+2025-07-03  3:17:00 0 [Note] mysqld.exe: SSPI: using principal name 'localhost', mech 'Negotiate'
+2025-07-03  3:17:00 0 [Note] InnoDB: Buffer pool(s) load completed at 250703  3:17:00
+2025-07-03  3:17:00 0 [Note] Server socket created on IP: '::'.
+2025-07-03  3:17:00 0 [Note] Server socket created on IP: '0.0.0.0'.
+2025-07-03  3:17:00 0 [Note] mysqld.exe: Event Scheduler: Loaded 0 events
+2025-07-03  3:17:00 0 [Note] C:\Users\Mehdi\Downloads\salle-des-jeux\salle-des-jeux\mariadb\bin\mysqld.exe: ready for connections.
+Version: '11.8.2-MariaDB'  socket: ''  port: 3307  mariadb.org binary distribution
+2025-07-03  3:23:37 0 [Note] console_event_handler: received CTRL_C_EVENT event, shutting down
+2025-07-03  3:23:37 0 [Note] C:\Users\Mehdi\Downloads\salle-des-jeux\salle-des-jeux\mariadb\bin\mysqld.exe (initiated by: unknown): Normal shutdown
+2025-07-03  3:23:37 0 [Note] InnoDB: FTS optimize thread exiting.
+2025-07-03  3:23:37 0 [Note] InnoDB: Starting shutdown...
+2025-07-03  3:23:37 0 [Note] InnoDB: Dumping buffer pool(s) to C:\Users\Mehdi\Downloads\salle-des-jeux\salle-des-jeux\mariadb\data\ib_buffer_pool
+2025-07-03  3:23:37 0 [Note] InnoDB: Buffer pool(s) dump completed at 250703  3:23:37
+2025-07-03  3:23:37 0 [Note] InnoDB: Removed temporary tablespace data file: "./ibtmp1"
+2025-07-03  3:23:37 0 [Note] InnoDB: Shutdown completed; log sequence number 450371; transaction id 804
+2025-07-03  3:23:37 0 [Note] C:\Users\Mehdi\Downloads\salle-des-jeux\salle-des-jeux\mariadb\bin\mysqld.exe: Shutdown complete
+2025-07-03  3:23:51 0 [Note] Starting MariaDB 11.8.2-MariaDB source revision 8d36cafe4fc700e6e577d5a36650c58707e76b92 server_uid unknown as process 16748
+2025-07-03  3:23:51 0 [Note] InnoDB: Compressed tables use zlib 1.3.1
+2025-07-03  3:23:51 0 [Note] InnoDB: Number of transaction pools: 1
+2025-07-03  3:23:51 0 [Note] InnoDB: Using crc32 + pclmulqdq instructions
+2025-07-03  3:23:51 0 [Note] InnoDB: innodb_buffer_pool_size_max=128m, innodb_buffer_pool_size=128m
+2025-07-03  3:23:51 0 [Note] InnoDB: Completed initialization of buffer pool
+2025-07-03  3:23:51 0 [Note] InnoDB: File system buffers for log disabled (block size=4096 bytes)
+2025-07-03  3:23:51 0 [Note] InnoDB: End of log at LSN=450371
+2025-07-03  3:23:51 0 [Note] InnoDB: Opened 3 undo tablespaces
+2025-07-03  3:23:51 0 [Note] InnoDB: 128 rollback segments in 3 undo tablespaces are active.
+2025-07-03  3:23:51 0 [Note] InnoDB: Setting file './ibtmp1' size to 12.000MiB. Physically writing the file full; Please wait ...
+2025-07-03  3:23:51 0 [Note] InnoDB: File './ibtmp1' size is now 12.000MiB.
+2025-07-03  3:23:51 0 [Note] InnoDB: log sequence number 450371; transaction id 805
+2025-07-03  3:23:51 0 [Note] Plugin 'FEEDBACK' is disabled.
+2025-07-03  3:23:51 0 [Note] InnoDB: Loading buffer pool(s) from C:\Users\Mehdi\Downloads\salle-des-jeux\salle-des-jeux\mariadb\data\ib_buffer_pool
+2025-07-03  3:23:51 0 [Note] mysqld.exe: SSPI: using principal name 'localhost', mech 'Negotiate'
+2025-07-03  3:23:51 0 [Note] InnoDB: Buffer pool(s) load completed at 250703  3:23:51
+2025-07-03  3:23:52 0 [Note] Server socket created on IP: '::'.
+2025-07-03  3:23:52 0 [Note] Server socket created on IP: '0.0.0.0'.
+2025-07-03  3:23:52 0 [Note] mysqld.exe: Event Scheduler: Loaded 0 events
+2025-07-03  3:23:52 0 [Note] C:\Users\Mehdi\Downloads\salle-des-jeux\salle-des-jeux\mariadb\bin\mysqld.exe: ready for connections.
+Version: '11.8.2-MariaDB'  socket: ''  port: 3307  mariadb.org binary distribution
+2025-07-03  3:23:58 0 [Note] console_event_handler: received CTRL_C_EVENT event, shutting down
+2025-07-03  3:23:58 0 [Note] C:\Users\Mehdi\Downloads\salle-des-jeux\salle-des-jeux\mariadb\bin\mysqld.exe (initiated by: unknown): Normal shutdown
+2025-07-03  3:23:58 0 [Note] InnoDB: FTS optimize thread exiting.
+2025-07-03  3:23:58 0 [Note] InnoDB: Starting shutdown...
+2025-07-03  3:23:58 0 [Note] InnoDB: Dumping buffer pool(s) to C:\Users\Mehdi\Downloads\salle-des-jeux\salle-des-jeux\mariadb\data\ib_buffer_pool
+2025-07-03  3:23:58 0 [Note] InnoDB: Buffer pool(s) dump completed at 250703  3:23:58
+2025-07-03  3:23:58 0 [Note] InnoDB: Removed temporary tablespace data file: "./ibtmp1"
+2025-07-03  3:23:58 0 [Note] InnoDB: Shutdown completed; log sequence number 450371; transaction id 806
+2025-07-03  3:23:58 0 [Note] C:\Users\Mehdi\Downloads\salle-des-jeux\salle-des-jeux\mariadb\bin\mysqld.exe: Shutdown complete
+2025-07-05 17:32:59 0 [Note] Starting MariaDB 11.8.2-MariaDB source revision 8d36cafe4fc700e6e577d5a36650c58707e76b92 server_uid unknown as process 1396
+2025-07-05 17:32:59 0 [Note] InnoDB: Compressed tables use zlib 1.3.1
+2025-07-05 17:32:59 0 [Note] InnoDB: Number of transaction pools: 1
+2025-07-05 17:32:59 0 [Note] InnoDB: Using crc32 + pclmulqdq instructions
+2025-07-05 17:32:59 0 [Note] InnoDB: innodb_buffer_pool_size_max=128m, innodb_buffer_pool_size=128m
+2025-07-05 17:32:59 0 [Note] InnoDB: Completed initialization of buffer pool
+2025-07-05 17:32:59 0 [Note] InnoDB: File system buffers for log disabled (block size=4096 bytes)
+2025-07-05 17:32:59 0 [Note] InnoDB: End of log at LSN=568613
+2025-07-05 17:32:59 0 [Note] InnoDB: Opened 3 undo tablespaces
+2025-07-05 17:32:59 0 [Note] InnoDB: 128 rollback segments in 3 undo tablespaces are active.
+2025-07-05 17:32:59 0 [Note] InnoDB: Setting file './ibtmp1' size to 12.000MiB. Physically writing the file full; Please wait ...
+2025-07-05 17:32:59 0 [Note] InnoDB: File './ibtmp1' size is now 12.000MiB.
+2025-07-05 17:32:59 0 [Note] InnoDB: log sequence number 568613; transaction id 1038
+2025-07-05 17:32:59 0 [Note] Plugin 'FEEDBACK' is disabled.
+2025-07-05 17:32:59 0 [Note] InnoDB: Loading buffer pool(s) from C:\Users\Mehdi\Desktop\logiciel\salle-des-jeux vrsion basic\salle-des-jeux\mariadb\data\ib_buffer_pool
+2025-07-05 17:32:59 0 [Note] mysqld.exe: SSPI: using principal name 'localhost', mech 'Negotiate'
+2025-07-05 17:32:59 0 [Note] InnoDB: Buffer pool(s) load completed at 250705 17:32:59
+2025-07-05 17:33:00 0 [Note] Server socket created on IP: '::'.
+2025-07-05 17:33:00 0 [ERROR] Can't start server: Bind on TCP/IP port. Got error: 10048: Une seule utilisation de chaque adresse de socket (protocole/adresse réseau/port) est habituellement autorisée.
+
+2025-07-05 17:33:00 0 [ERROR] Do you already have another server running on port: 3307 ?
+2025-07-05 17:33:00 0 [ERROR] Aborting
+2025-07-05 17:34:46 0 [Note] Starting MariaDB 11.8.2-MariaDB source revision 8d36cafe4fc700e6e577d5a36650c58707e76b92 server_uid unknown as process 9268
+2025-07-05 17:34:46 0 [Note] InnoDB: Compressed tables use zlib 1.3.1
+2025-07-05 17:34:46 0 [Note] InnoDB: Number of transaction pools: 1
+2025-07-05 17:34:46 0 [Note] InnoDB: Using crc32 + pclmulqdq instructions
+2025-07-05 17:34:46 0 [Note] InnoDB: innodb_buffer_pool_size_max=128m, innodb_buffer_pool_size=128m
+2025-07-05 17:34:46 0 [Note] InnoDB: Completed initialization of buffer pool
+2025-07-05 17:34:46 0 [Note] InnoDB: File system buffers for log disabled (block size=4096 bytes)
+2025-07-05 17:34:46 0 [Note] InnoDB: End of log at LSN=568613
+2025-07-05 17:34:46 0 [Note] InnoDB: Opened 3 undo tablespaces
+2025-07-05 17:34:46 0 [Note] InnoDB: 128 rollback segments in 3 undo tablespaces are active.
+2025-07-05 17:34:46 0 [Note] InnoDB: Setting file './ibtmp1' size to 12.000MiB. Physically writing the file full; Please wait ...
+2025-07-05 17:34:46 0 [Note] InnoDB: File './ibtmp1' size is now 12.000MiB.
+2025-07-05 17:34:46 0 [Note] InnoDB: log sequence number 568613; transaction id 1038
+2025-07-05 17:34:46 0 [Note] Plugin 'FEEDBACK' is disabled.
+2025-07-05 17:34:46 0 [Note] InnoDB: Loading buffer pool(s) from C:\Users\Mehdi\Desktop\logiciel\salle-des-jeux vrsion basic\salle-des-jeux\mariadb\data\ib_buffer_pool
+2025-07-05 17:34:46 0 [Note] mysqld.exe: SSPI: using principal name 'localhost', mech 'Negotiate'
+2025-07-05 17:34:46 0 [Note] InnoDB: Buffer pool(s) load completed at 250705 17:34:46
+2025-07-05 17:34:47 0 [Note] Server socket created on IP: '::'.
+2025-07-05 17:34:47 0 [Note] Server socket created on IP: '0.0.0.0'.
+2025-07-05 17:34:47 0 [Note] mysqld.exe: Event Scheduler: Loaded 0 events
+2025-07-05 17:34:47 0 [Note] C:\Users\Mehdi\Desktop\logiciel\salle-des-jeux vrsion basic\salle-des-jeux\mariadb\bin\mysqld.exe: ready for connections.
+Version: '11.8.2-MariaDB'  socket: ''  port: 3309  mariadb.org binary distribution
+2025-07-05 17:38:44 0 [Note] console_event_handler: received CTRL_C_EVENT event, shutting down
+2025-07-05 17:38:44 0 [Note] C:\Users\Mehdi\Desktop\logiciel\salle-des-jeux vrsion basic\salle-des-jeux\mariadb\bin\mysqld.exe (initiated by: unknown): Normal shutdown
+2025-07-05 17:38:44 0 [Note] InnoDB: FTS optimize thread exiting.
+2025-07-05 17:38:44 0 [Note] InnoDB: Starting shutdown...
+2025-07-05 17:38:44 0 [Note] InnoDB: Dumping buffer pool(s) to C:\Users\Mehdi\Desktop\logiciel\salle-des-jeux vrsion basic\salle-des-jeux\mariadb\data\ib_buffer_pool
+2025-07-05 17:38:44 0 [Note] InnoDB: Buffer pool(s) dump completed at 250705 17:38:44
+2025-07-05 17:38:44 0 [Note] InnoDB: Removed temporary tablespace data file: "./ibtmp1"
+2025-07-05 17:38:44 0 [Note] InnoDB: Shutdown completed; log sequence number 568613; transaction id 1048
+2025-07-05 17:38:44 0 [Note] C:\Users\Mehdi\Desktop\logiciel\salle-des-jeux vrsion basic\salle-des-jeux\mariadb\bin\mysqld.exe: Shutdown complete
+2025-07-12  0:10:26 0 [Note] Starting MariaDB 11.8.2-MariaDB source revision 8d36cafe4fc700e6e577d5a36650c58707e76b92 server_uid unknown as process 7736
+2025-07-12  0:10:26 0 [Note] InnoDB: Compressed tables use zlib 1.3.1
+2025-07-12  0:10:26 0 [Note] InnoDB: Number of transaction pools: 1
+2025-07-12  0:10:26 0 [Note] InnoDB: Using crc32 + pclmulqdq instructions
+2025-07-12  0:10:26 0 [Note] InnoDB: innodb_buffer_pool_size_max=128m, innodb_buffer_pool_size=128m
+2025-07-12  0:10:26 0 [Note] InnoDB: Completed initialization of buffer pool
+2025-07-12  0:10:26 0 [Note] InnoDB: File system buffers for log disabled (block size=4096 bytes)
+2025-07-12  0:10:26 0 [Note] InnoDB: Starting crash recovery from checkpoint LSN=568613
+2025-07-12  0:10:26 0 [Note] InnoDB: End of log at LSN=724025
+2025-07-12  0:10:26 0 [Note] InnoDB: To recover: 96 pages
+2025-07-12  0:10:26 0 [Note] InnoDB: Opened 3 undo tablespaces
+2025-07-12  0:10:26 0 [Note] InnoDB: 128 rollback segments in 3 undo tablespaces are active.
+2025-07-12  0:10:26 0 [Note] InnoDB: Removed temporary tablespace data file: "./ibtmp1"
+2025-07-12  0:10:26 0 [Note] InnoDB: Setting file './ibtmp1' size to 12.000MiB. Physically writing the file full; Please wait ...
+2025-07-12  0:10:26 0 [Note] InnoDB: File './ibtmp1' size is now 12.000MiB.
+2025-07-12  0:10:26 0 [Note] InnoDB: log sequence number 724025; transaction id 1390
+2025-07-12  0:10:26 0 [Note] InnoDB: Loading buffer pool(s) from C:\Users\Mehdi\Desktop\logiciel salle des jeux\salle-des-jeux vrsion basic for edit f\salle-des-jeux\mariadb\data\ib_buffer_pool
+2025-07-12  0:10:26 0 [Note] Plugin 'FEEDBACK' is disabled.
+2025-07-12  0:10:26 0 [Note] mysqld.exe: SSPI: using principal name 'localhost', mech 'Negotiate'
+2025-07-12  0:10:26 0 [Note] InnoDB: Buffer pool(s) load completed at 250712  0:10:26
+2025-07-12  0:10:26 0 [Note] Recovering after a crash using tc.log
+2025-07-12  0:10:26 0 [Note] Starting table crash recovery...
+2025-07-12  0:10:26 0 [Note] Crash table recovery finished.
+2025-07-12  0:10:29 0 [Note] Server socket created on IP: '::'.
+2025-07-12  0:10:29 0 [Note] Server socket created on IP: '0.0.0.0'.
+2025-07-12  0:10:29 0 [Note] mysqld.exe: Event Scheduler: Loaded 0 events
+2025-07-12  0:10:29 0 [Note] .\mariadb\bin\mysqld.exe: ready for connections.
+Version: '11.8.2-MariaDB'  socket: ''  port: 3307  mariadb.org binary distribution
+2025-07-12  0:11:07 4 [Warning] Aborted connection 4 to db: 'unconnected' user: 'unauthenticated' host: 'localhost' (Got an error reading communication packets)
+2025-07-12  0:11:07 4 [Warning] Aborted connection 4 to db: 'unconnected' user: 'unauthenticated' host: 'localhost' (This connection closed normally without authentication)
+2025-07-12  0:12:07 10 [Warning] Aborted connection 10 to db: 'play' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2025-07-12  0:12:07 9 [Warning] Aborted connection 9 to db: 'play' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2025-07-12  0:12:07 5 [Warning] Aborted connection 5 to db: 'play' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2025-07-12  0:12:07 11 [Warning] Aborted connection 11 to db: 'play' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2025-07-12  0:12:07 7 [Warning] Aborted connection 7 to db: 'play' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2025-07-12  0:12:07 8 [Warning] Aborted connection 8 to db: 'play' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2025-07-12  0:12:07 6 [Warning] Aborted connection 6 to db: 'play' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2025-07-12  0:12:07 12 [Warning] Aborted connection 12 to db: 'play' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2025-07-12  0:12:07 13 [Warning] Aborted connection 13 to db: 'play' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2025-07-12  0:12:07 14 [Warning] Aborted connection 14 to db: 'play' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2025-07-12  0:12:56 15 [Warning] Aborted connection 15 to db: 'unconnected' user: 'unauthenticated' host: 'localhost' (Got an error reading communication packets)
+2025-07-12  0:12:56 15 [Warning] Aborted connection 15 to db: 'unconnected' user: 'unauthenticated' host: 'localhost' (This connection closed normally without authentication)
+2025-07-12  1:18:44 18 [Warning] Aborted connection 18 to db: 'play' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2025-07-12  1:18:44 23 [Warning] Aborted connection 23 to db: 'play' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2025-07-12  1:18:44 20 [Warning] Aborted connection 20 to db: 'play' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2025-07-12  1:18:44 21 [Warning] Aborted connection 21 to db: 'play' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2025-07-12  1:18:44 16 [Warning] Aborted connection 16 to db: 'play' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2025-07-12  1:18:44 19 [Warning] Aborted connection 19 to db: 'play' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2025-07-12  1:18:44 17 [Warning] Aborted connection 17 to db: 'play' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2025-07-12  1:18:44 25 [Warning] Aborted connection 25 to db: 'play' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2025-07-12  1:18:44 24 [Warning] Aborted connection 24 to db: 'play' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2025-07-12  1:18:44 22 [Warning] Aborted connection 22 to db: 'play' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2025-07-12  1:18:49 3 [Warning] Aborted connection 3 to db: 'unconnected' user: 'root' host: 'localhost' (Got an error reading communication packets)
+2025-07-12  1:19:29 0 [Note] console_event_handler: received CTRL_CLOSE_EVENT event, terminating

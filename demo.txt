@@ -1,0 +1,47 @@
+app.whenReady().then(async () => {
+  console.log("🚀 App is ready");
+
+  // 🔒 Check for demo expiration (15 July 2025)
+  const today = new Date();
+  const demoExpiry = new Date("2025-07-15T23:59:59");
+
+  if (today > demoExpiry) {
+    const win = new BrowserWindow({
+      width: 600,
+      height: 300,
+      resizable: false,
+      autoHideMenuBar: true,
+      webPreferences: { contextIsolation: true }
+    });
+
+    const expiredHtml = `
+      <html>
+        <body style="font-family: sans-serif; background-color: #1e1e1e; color: #fff; display: flex; flex-direction: column; align-items: center; justify-content: center; height: 100vh; margin: 0;">
+          <h1 style="color: #f77;">⏳ Demo Expired</h1>
+          <p>This demo version has expired as of <strong>July 15, 2025</strong>.</p>
+          <p>Please contact support to get access.</p>
+        </body>
+      </html>
+    `;
+
+    win.loadURL("data:text/html;charset=utf-8," + encodeURIComponent(expiredHtml));
+    return; // Stop further app loading
+  }
+
+  // 🧪 Start services in parallel and wait for both to finish
+  const [mariadbOK, backendOK] = await Promise.all([
+    startMariaDB(),
+    startBackend(),
+  ]);
+
+  console.log(`MariaDB Ok: ${mariadbOK}, Backend Ok: ${backendOK}`);
+
+  // Now create the window with both flags
+  createWindow(backendOK, mariadbOK);
+
+  app.on("activate", () => {
+    if (BrowserWindow.getAllWindows().length === 0) {
+      createWindow(backendOK, mariadbOK);
+    }
+  });
+});
